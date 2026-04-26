@@ -18,12 +18,13 @@ const lenis = new Lenis({
   infinite: false,
 })
 
-function raf(time) {
-  lenis.raf(time)
-  requestAnimationFrame(raf)
-}
+lenis.on('scroll', ScrollTrigger.update)
 
-requestAnimationFrame(raf)
+gsap.ticker.add((time)=>{
+  lenis.raf(time * 1000)
+})
+
+gsap.ticker.lagSmoothing(0, 0)
 
 // Header Scroll Effect
 const header = document.querySelector('.header');
@@ -111,31 +112,7 @@ gsap.utils.toArray('.section-title').forEach(title => {
   });
 });
 
-// Services Cards Stagger
-gsap.from('.service-card', {
-  y: 50,
-  opacity: 0,
-  duration: 0.8,
-  stagger: 0.2,
-  ease: 'power2.out',
-  scrollTrigger: {
-    trigger: '.services-grid',
-    start: 'top 80%',
-  }
-});
-
-// Features Stagger
-gsap.from('.feature-item', {
-  x: -50,
-  opacity: 0,
-  duration: 0.8,
-  stagger: 0.2,
-  ease: 'power2.out',
-  scrollTrigger: {
-    trigger: '.features-list',
-    start: 'top 80%',
-  }
-});
+// Services and Features GSAP animations removed to ensure visibility.
 
 // Parallax Image Effect
 gsap.to('.parallax-img img', {

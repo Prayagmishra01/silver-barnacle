@@ -28,8 +28,12 @@ body {
   font-family: var(--font-body);
   color: var(--text-dark);
   background-color: var(--bg-color);
-  line-height: 1.6;
+  line-height: 1.8;
   overflow-x: hidden;
+}
+
+p {
+  margin-bottom: 1.2rem;
 }
 
 a {
@@ -55,7 +59,7 @@ img {
 }
 
 .section-padding {
-  padding: 100px 0;
+  padding: 120px 0;
 }
 
 .bg-light {
@@ -68,21 +72,22 @@ img {
 
 .section-title {
   font-family: var(--font-heading);
-  font-size: 2.8rem;
+  font-size: 3rem;
   color: var(--primary);
-  margin-bottom: 2rem;
+  margin-bottom: 3.5rem;
   position: relative;
 }
 
 .section-title.text-center::after {
   content: '';
   position: absolute;
-  bottom: -10px;
+  bottom: -15px;
   left: 50%;
   transform: translateX(-50%);
-  width: 60px;
-  height: 3px;
+  width: 80px;
+  height: 4px;
   background-color: var(--secondary);
+  border-radius: 2px;
 }
 
 /* Buttons */
@@ -440,6 +445,7 @@ img {
   font-size: 0.95rem;
   color: #666;
   transition: color 0.4s ease;
+  margin-bottom: 0;
 }
 
 .service-card:hover i,
@@ -486,13 +492,14 @@ img {
 .feature-text h4 {
   font-family: var(--font-heading);
   font-size: 1.3rem;
-  margin-bottom: 5px;
+  margin-bottom: 8px;
   color: var(--primary);
 }
 
 .feature-text p {
   color: #555;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  margin-bottom: 0;
 }
 
 /* Classes Section */
@@ -501,6 +508,7 @@ img {
   grid-template-columns: 1fr 1fr;
   gap: 40px;
   margin-top: 50px;
+  align-items: start;
 }
 
 .class-category {
@@ -624,17 +632,19 @@ img {
 
 .testimonial-card p {
   font-style: italic;
-  font-size: 1.1rem;
+  font-size: 1.15rem;
   color: #555;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
   position: relative;
   z-index: 2;
+  line-height: 1.8;
 }
 
 .testimonial-card h4 {
   font-family: var(--font-heading);
   color: var(--primary);
   font-size: 1.1rem;
+  margin-bottom: 0;
 }
 
 /* CTA Banner */
@@ -664,6 +674,7 @@ img {
   grid-template-columns: 1fr 1fr;
   gap: 50px;
   margin-top: 50px;
+  align-items: start;
 }
 
 .info-item {
